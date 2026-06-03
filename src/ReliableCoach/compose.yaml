@@ -1,0 +1,7 @@
+﻿services:
+  realiablecoach.web:
+    image: realiablecoach.web
+    build:
+      context: .
+      dockerfile: RealiableCoach.Web/Dockerfile
+
